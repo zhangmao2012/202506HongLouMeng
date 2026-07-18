@@ -11,9 +11,9 @@
 
 ## 小标题
 
-![headimg1](C:\Users\24087\Desktop\202506HongLouMeng\MyGit_Demo\MyGit_Demo\bin\Debug\headimg1.jpg)
+![headimg1](https://pics0.baidu.com/feed/730e0cf3d7ca7bcbfe7a98f15ae96b71f424a8da.jpeg@f_auto?token=431ee1d81ff45437ce668eed9018a178)
 
-![headimg2](C:\Users\24087\Desktop\202506HongLouMeng\MyGit_Demo\MyGit_Demo\bin\Debug\headimg2.jpg)
+![headimg2](https://pics0.baidu.com/feed/72f082025aafa40fb5cb15070cc45d5e79f01909.jpeg@f_auto?token=051b0a7e58666a0fdd5e9c902e1439d0)
 
 
 
